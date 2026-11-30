@@ -8,7 +8,7 @@
 				<ul class="dropdown_item">
 					@foreach($relatedPages as $relatedPage)
 						<li>
-							<a href="{{ $relatedPage->slug }}"
+							<a href="{{ $relatedPage->slug }}" target={{ $relatedPage->target_blank ? '_blank' : '_self' }}
 								class="{{ $relatedPage->slug === $page->slug ? 'active' : '' }}">
 								{{ $relatedPage->title }}
 							</a>
