@@ -20,13 +20,13 @@ class CMSController extends Controller
                 ->where('page_type', 'cms')
                 ->where('parent_page_id', $page->parent_page_id)
                 ->orderBy('display_order')
-                ->get(['title', 'slug']);
+                ->get(['title', 'slug', 'target_blank']);
         } else {
             $relatedPages = Page::published()
                 ->where('page_type', 'cms')
                 ->where('parent_page_id', $page->id)
                 ->orderBy('display_order')
-                ->get(['title', 'slug']);
+                ->get(['title', 'slug', 'target_blank']);
         }
 
         if ($page->sections->isEmpty()) {
@@ -34,7 +34,6 @@ class CMSController extends Controller
                 'page' => $page,
             ]);
         }
-
        
 
         return view('cms.show', [
