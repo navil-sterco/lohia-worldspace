@@ -63,7 +63,7 @@
 {!! $cms['home_seventh_section_6'] ?? '' !!}
 
 <section class="speak_sec">
-    {!! $cms['home_testimonial_7'] ?? '' !!}
+    {!! $cms['home_testimonial_8'] ?? '' !!}
 
     @php
         $testimonials = collect($modular['testimonials'] ?? [])
