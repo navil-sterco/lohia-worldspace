@@ -365,7 +365,49 @@ $(document).ready(function () {
     });
 });
 
+const MemberSwiper = new Swiper('.member_swiper', {
+    loop: true,
+    slidesPerView: 3,
+    spaceBetween: 0,
+    speed: 800,
+    autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+    },
+    grabCursor: true,
+    watchOverflow: true,
+    observer: true,
+    observeParents: true,
 
+    navigation: {
+        nextEl: ".landcr-next",
+        prevEl: ".landcr-prev",
+    },
+
+    breakpoints: {
+        0: {
+            slidesPerView: 3,
+            spaceBetween: 5,
+        },
+        768: {
+            slidesPerView: 3,
+            spaceBetween: 5,
+        },
+        992: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+        },
+        1200: {
+            slidesPerView: 3,
+            spaceBetween: 15,
+        },
+        1900: {
+            slidesPerView: 3,
+            spaceBetween: 22,
+        }
+    }
+});
 const ProdcrSwiper = new Swiper('.prodcr_swiper', {
     loop: true,
     slidesPerView: 1,

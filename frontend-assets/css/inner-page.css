@@ -25,9 +25,9 @@ body:has(.sticky) .inner_menu{position:-webkit-sticky;position:sticky;top:0;padd
 .abtover_caption{position:relative;padding-left:24rem;margin-top:14rem;}
 .abt_victor{position:absolute;left:0;top:0;width:10rem;height:100%;}
 .abtover_caption>p{padding-right:8rem;}
-.member_grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 2.2rem;margin-top:8.9rem;padding-right:0.8rem;}
-.member_grid>.title21{grid-column:span 3;}
-
+.member_grid{display: grid;gap: 1.2rem; margin-top:8.9rem;padding-right:0.8rem;}
+/* .member_grid>.title21{grid-column:span 3;} */
+.member_swiper{width: 100%;}
 @media(max-width:1024px){
     .abtover_grid{grid-template-columns:100%;gap:5.6rem;}
     .abtover_wrapper>.title72{margin-top:3rem;padding-right:0;}

@@ -28,7 +28,7 @@
                             $isActive = $item->slug === $baseSlug;
                         @endphp
                         <li class="{{ $isActive ? 'active' : '' }}">
-                            <a href="{{ url($item->slug) }}"
+                            <a href="{{ url($item->slug) }}" target={{ $item->target_blank ? '_blank' : '_self' }}
                                @if($isActive) aria-current="page" @endif>
                                 {{ $item->title }}
                             </a>

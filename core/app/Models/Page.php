@@ -160,22 +160,22 @@ class Page extends Model
                 $mapped[$slug][] = $entryData;
             }
 
-            foreach ($entry->relatedEntries as $related) {
-                if ($related->module && $related->module->slug) {
+            // foreach ($entry->relatedEntries as $related) {
+            //     if ($related->module && $related->module->slug) {
 
-                    $relatedSlug = $related->module->slug;
+            //         $relatedSlug = $related->module->slug;
 
-                    if (!isset($mapped[$relatedSlug])) {
-                        $mapped[$relatedSlug] = [];
-                    }
+            //         if (!isset($mapped[$relatedSlug])) {
+            //             $mapped[$relatedSlug] = [];
+            //         }
 
-                    $relatedData = $related->data ?? [];
+            //         $relatedData = $related->data ?? [];
 
-                    $relatedData['slug'] = $related->slug;
-                    unset($relatedData['sections']);
-                    $mapped[$relatedSlug][] = $relatedData;
-                }
-            }
+            //         $relatedData['slug'] = $related->slug;
+            //         unset($relatedData['sections']);
+            //         $mapped[$relatedSlug][] = $relatedData;
+            //     }
+            // }
         }
 
         foreach ($mapped as $slug => $items) {

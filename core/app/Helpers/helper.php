@@ -119,7 +119,7 @@ function insightMenu(string $slug): array
             ->where('page_type', 'cms')
             ->where('parent_page_id', $page->parent_page_id)
             ->orderBy('display_order')
-            ->get(['title', 'slug']);
+            ->get(['title', 'slug', 'target_blank']);
     } else {
         $parent = $page;
 
@@ -127,7 +127,7 @@ function insightMenu(string $slug): array
             ->where('page_type', 'cms')
             ->where('parent_page_id', $page->id)
             ->orderBy('display_order')
-            ->get(['title', 'slug']);
+            ->get(['title', 'slug', 'target_blank']);
     }
 
     return [

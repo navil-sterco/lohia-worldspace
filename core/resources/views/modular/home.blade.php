@@ -61,10 +61,82 @@
 {!! $cms['home_fifth_section_4'] ?? '' !!}
 {!! $cms['home_sixth_section_5'] ?? '' !!}
 {!! $cms['home_seventh_section_6'] ?? '' !!}
-{!! $cms['editor_7'] ?? '' !!}
+
+<section class="speak_sec">
+    {!! $cms['home_testimonial_7'] ?? '' !!}
+
+    @php
+        $testimonials = collect($modular['testimonials'] ?? [])
+            ->sortBy('display_order')
+            ->values();
+    @endphp
+
+    @if($testimonials->isNotEmpty())
+        <div class="speak_container">
+            <div class="speak_wrapper">
+                <div class="speak_swiper swiper">
+                    <div class="swiper-wrapper">
+
+                        @foreach($testimonials as $item)
+                            <div class="swiper-slide">
+                                <div class="speak_video commonvideo_wraper">
+                                    <div class="speak_vdobx">
+
+                                        <video
+                                            class="desktop_video"
+                                            muted
+                                            autoplay
+                                            playsinline
+                                            loop
+                                            poster="{{ $item['thumbnail_image'] ?? '' }}">
+
+                                            <source src="{{ $item['video'] ?? '' }}"
+                                                type="video/mp4">
+                                        </video>
+
+                                        <button type="button" class="play_btn">
+                                            <img src="{{ asset('frontend-assets/images/quote.svg') }}"
+                                                alt="play" class="img-fluid">
+
+                                            <img src="{{ asset('frontend-assets/images/pause.svg') }}"
+                                                alt="pause" class="img-fluid">
+                                        </button>
+                                    </div>
+
+                                    <div class="speak_content">
+                                        <div class="speak_msgbx">
+                                            <h3 class="title60">
+                                                {{ $item['heading'] ?? '' }}
+                                            </h3>
+
+                                            <p>
+                                                {{ $item['description'] ?? '' }}
+                                            </p>
+                                        </div>
+
+                                        <div class="speck_info">
+                                            <div class="speck_name">
+                                                {{ strtoupper($item['name'] ?? '') }}
+                                            </div>
+                                            <div class="speck_address">{{ $item['designation'] ?? '' }}</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        @endforeach
+
+                    </div>
+                </div>
+
+                <div class="swiper-button-prev speak-prev"></div>
+                <div class="swiper-button-next speak-next"></div>
+            </div>
+        </div>
+    @endif
+</section>
 
 <!-- <section class="speak_sec">
-    {!! $cms['home_testimonial_7'] ?? '' !!}
+    {!! $cms['home_testimonial_8'] ?? '' !!}
     <div class="container">
         <div class="speak_wrapper">
             @if(!empty($modular['testimonials']))
@@ -120,69 +192,70 @@
             </h3>
         </div>
         <div class="whatson_grid">
-        @foreach (array_slice($modular['blogs'] ?? [], 0, 3) as $index => $blog)
+            @foreach (array_slice($modular['blogs'] ?? [], 0, 3) as $index => $blog)
 
-            @php
-                $date = !empty($blog['date'])
-                    ? \Carbon\Carbon::parse($blog['date'])
-                    : null;
+                @php
+                    $date = !empty($blog['date'])
+                        ? \Carbon\Carbon::parse($blog['date'])
+                        : null;
 
-                $name = $blog['name'] ?? '';
-                $category = $blog['category'] ?? '';
-                $description = $blog['description'] ?? '';
-                $image = $blog['home_image'] ?? '';
-                $slug = $blog['slug'] ?? '';
+                    $name = $blog['name'] ?? '';
+                    $category = $blog['category'] ?? '';
+                    $description = $blog['description'] ?? '';
+                    $image = $blog['home_image'] ?? '';
+                    $slug = $blog['slug'] ?? '';
 
-                $victor = in_array($index, [0, 2, 3])
-                    ? 'victor-dash07.svg'
-                    : null;
+                    $victor = in_array($index, [0, 2, 3])
+                        ? 'victor-dash07.svg'
+                        : null;
 
-                if ($index === 0) {
-                    $victor = 'victor-dash06.svg';
-                }
-            @endphp
+                    if ($index === 0) {
+                        $victor = 'victor-dash06.svg';
+                    }
+                @endphp
 
-            <div class="whatson_item reveal-left">
-                
-                @if ($image)
-                    <figure>
-                        <img src="{{ $image }}" alt="{{ $name }}" class="img-fluid w-100">
-                    </figure>
-                @endif
-                <div class="whatson_caption">
-                    {{-- @if ($victor)
+                <div class="whatson_item reveal-left">
+
+                    @if ($image)
+                        <figure>
+                            <img src="{{ $image }}" alt="{{ $name }}" class="img-fluid w-100">
+                        </figure>
+                    @endif
+                    <div class="whatson_caption">
+                        {{-- @if ($victor)
                         <div class="whatson_victor">
-                            <img src="{{ asset('frontend-assets/images/' . $victor) }}" alt="victor" class="img-fluid w-100">
+                            <img src="{{ asset('frontend-assets/images/' . $victor) }}" alt="victor"
+                                class="img-fluid w-100">
                         </div>
-                    @endif --}}
-                    <div class="whatson_date">
-                        @if ($date)
-                            <div class="date_item">
-                                <h3>{{ $date->format('d') }}</h3>
-                                <p>
-                                    <strong>{{ strtoupper($date->format('M')) }}</strong>
-                                    {{ $date->format('Y') }}
-                                </p>
-                            </div>
-                        @endif
-                        @if ($category)
-                        <div class="whatson_write">
-                            {{ $category }}
+                        @endif --}}
+                        <div class="whatson_date">
+                            @if ($date)
+                                <div class="date_item">
+                                    <h3>{{ $date->format('d') }}</h3>
+                                    <p>
+                                        <strong>{{ strtoupper($date->format('M')) }}</strong>
+                                        {{ $date->format('Y') }}
+                                    </p>
+                                </div>
+                            @endif
+                            @if ($category)
+                                <div class="whatson_write">
+                                    {{ $category }}
+                                </div>
+                            @endif
                         </div>
-                        @endif
+                        <p>{{ $name }}</p>
                     </div>
-                    <p>{{ $name }}</p>
+                    @if ($slug)
+                        <a href="{{ url('blog/' . $slug) }}" class="overlap_btn">
+                            <img src="{{ asset('frontend-assets/images/arrow-red-thin.svg') }}" alt="arrow" class="img-fluid">
+                        </a>
+                    @endif
                 </div>
-                @if ($slug)
-                    <a href="{{ url('blog/' . $slug) }}" class="overlap_btn">
-                        <img src="{{ asset('frontend-assets/images/arrow-red-thin.svg') }}" alt="arrow" class="img-fluid">
-                    </a>
-                @endif
-            </div>
-        @endforeach
+            @endforeach
+        </div>
     </div>
-    </div>
-    
+
 </section>
 
 {!! $cms['home_social_wall_8'] ?? '' !!}
