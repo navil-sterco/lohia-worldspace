@@ -136,7 +136,7 @@
 </section>
 
 <!-- <section class="speak_sec">
-    {!! $cms['home_testimonial_7'] ?? '' !!}
+    {!! $cms['home_testimonial_8'] ?? '' !!}
     <div class="container">
         <div class="speak_wrapper">
             @if(!empty($modular['testimonials']))
