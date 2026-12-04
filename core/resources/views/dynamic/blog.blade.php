@@ -19,7 +19,7 @@
                 <div class="col-lg-11">
                     <div class="nws_grid">
                         <div class="nws_victor">
-                            <img src="{{ asset('frontend-assets/images/victor-dash14.svg') }}" alt="victor"
+                            <img src="{{ asset('frontend-assets/images/victor-dash08.svg') }}" alt="victor"
                                 class="img-fluid reveal-left w-100">
                         </div>
                         <div class="nws_caption">

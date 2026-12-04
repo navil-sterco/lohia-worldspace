@@ -10,7 +10,7 @@
         <div class="emicalc_grid">
             <div class="emiform_area">
                 <div class="emi_victor">
-                    <img src="{{ asset('frontend-assets/images/victor-dash10.svg') }}" alt="victor"
+                    <img src="{{ asset('frontend-assets/images/victor-dash08.svg') }}" alt="victor"
                         class="img-fluid w-100">
                 </div>
                 <div class="emi_form">

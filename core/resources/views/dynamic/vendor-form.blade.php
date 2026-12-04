@@ -11,7 +11,7 @@
 
         <div class="vendor_grid">
             <div class="cnt_victor">
-                <img src="{{ asset('frontend-assets/images/victor-dash10.svg') }}" alt="victor" class="img-fluid w-100">
+                <img src="{{ asset('frontend-assets/images/victor-dash08.svg') }}" alt="victor" class="img-fluid w-100">
             </div>
             <div class="vendor_form">
                 <h3 class="title48">FILL UP TO A LOHIA WORLDSPACE VENDOR</h3>
