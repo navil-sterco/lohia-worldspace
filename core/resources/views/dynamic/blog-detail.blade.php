@@ -14,7 +14,7 @@
                     </div>
                     <div class="nwsdtl_title">
                         <div class="nws_victor">
-                            <img src="{{ asset('frontend-assets/images/victor-dash15.svg') }}" alt="victor" class="img-fluid reveal-left w-100">
+                            <img src="{{ asset('frontend-assets/images/victor-dash08.svg') }}" alt="victor" class="img-fluid reveal-left w-100">
                         </div>
                         <div class="nws_date">
                             {{ \Carbon\Carbon::parse($blogDetail['detail']['date'])->format('d') }}<sup>{{ \Carbon\Carbon::parse($blogDetail['detail']['date'])->format('M') }}</sup>

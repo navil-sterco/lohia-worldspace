@@ -5,7 +5,7 @@
         <div class="prjtdtl_grid">
             <div class="prjtdtl_left">
                 <div class="proj_victor">
-                    <img src="{{ asset('frontend-assets/images/victor-dash18.svg') }}" alt="victor"
+                    <img src="{{ asset('frontend-assets/images/victor-dash08.svg') }}" alt="victor"
                         class="img-fluid w-100 reveal-top">
                 </div>
                 <div class="prjtdtl_title">
