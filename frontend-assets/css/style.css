@@ -75,6 +75,7 @@ h6{font:var(--font-18);color:var(--color-black);}
 .title36{font:var(--font-36);font-weight:var(--fw-600);color:var(--color-black);}
 .title48{font:var(--font-48);color:var(--color-black);text-transform:uppercase;}
 .title48 > strong{font:inherit;font-weight:inherit;color:var(--color-e5);}
+.title48 > span{font:inherit;font-weight:inherit;text-transform: initial;}
 .title42{font:var(--font-42);color:var(--color-black);}
 .title60{font:var(--font-60);color:var(--color-black);text-transform:uppercase;}
 .title72{font:var(--font-72);color:var(--color-black);text-transform:uppercase;}

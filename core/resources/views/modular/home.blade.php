@@ -63,7 +63,7 @@
 {!! $cms['home_seventh_section_6'] ?? '' !!}
 
 <section class="speak_sec">
-    {!! $cms['home_testimonial_7'] ?? '' !!}
+    {!! $cms['home_testimonial_8'] ?? '' !!}
 
     @php
         $testimonials = collect($modular['testimonials'] ?? [])
@@ -95,10 +95,10 @@
                                         </video>
 
                                         <button type="button" class="play_btn">
-                                            <img src="{{ asset('frontend-assets/images/quote.svg') }}"
+                                            <img src="{{ asset('frontend-assets/images/pause.svg') }}"
                                                 alt="play" class="img-fluid">
 
-                                            <img src="{{ asset('frontend-assets/images/pause.svg') }}"
+                                            <img src="{{ asset('frontend-assets/images/videoplay-icon.svg') }}"
                                                 alt="pause" class="img-fluid">
                                         </button>
                                     </div>
