@@ -6,8 +6,8 @@
 .legacy_carrying .carying_grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;align-items:center;}
 .legacy_carrying .carying_text{padding-inline:12rem;}
 .our_legacy{width:100%;overflow:hidden;padding-bottom:15rem;}
-.our_legacy .mesurd_grid{display:grid;grid-template-columns:55% auto;gap:10rem;align-items:center;margin-top:-15.7rem;}
-.our_legacy .measured_box{position:relative;padding:6.6rem;background:url(../images/victor-dash04.svg) no-repeat center;background-size:cover;background-color:var(--color-3e);z-index:1;}
+.our_legacy .mesurd_grid{display:grid;grid-template-columns:55% auto;gap:10rem;align-items:start;margin-top:0;}
+.our_legacy .measured_box{position:relative;margin-top:1rem;padding:6.6rem;background:url(../images/victor-dash04.svg) no-repeat center;background-size:cover;background-color:var(--color-3e);z-index:1;}
 .our_legacy .mesrd_victor{position:relative;z-index:-1;}
 .our_legacy .measured_box p{color:var(--color-white);}
 .our_legacy .measured_box::before{content:'';position:absolute;border:1px solid var(--color-3f);background-color:var(--color-3e);width:calc(100% - 6rem);height:calc(100% - 6rem);left:50%;top:50%;transform:translate(-50%,-50%);-webkit-transform:translate(-50%,-50%);-moz-transform:translate(-50%,-50%);-ms-transform:translate(-50%,-50%);-o-transform:translate(-50%,-50%);z-index:-1;}
@@ -17,25 +17,13 @@
     .our_legacy .mesurd_grid{gap:10rem;}
 }
 
-@media (max-width:1450px) {
-    .our_legacy .mesurd_grid{margin-top:-14.8rem;}
-}
-
-@media (max-width:1399px) {
-    .our_legacy .mesurd_grid{margin-top:-15.8rem;}
-}
 @media (max-width:1280px) {    
-    .our_legacy .mesurd_grid{margin-top:-18rem;}
     .legacy_carrying .carying_text{padding-inline:9rem;}
-}
-@media (max-width:1199px) {
-    .our_legacy .mesurd_grid{margin-top:-12rem;}
 }
 @media (max-width:1024px) {
     .legacy_carrying .carying_text{padding-inline:2rem;}
     .legacy_carrying{padding-block:7rem;}
     .our_legacy .mesurd_grid{gap:5rem;}
-    .our_legacy .mesurd_grid{margin-top:-15rem;}
     .our_legacy{padding-bottom:10rem;}
     .abtcollab_sec.lohia_global{margin-top:5rem;padding-bottom:8rem;}
 }
