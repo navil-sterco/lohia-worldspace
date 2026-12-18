@@ -97,10 +97,52 @@
                     Request Site Visit
                 </a> --}}
             </div>
-
             <div class="hamb_quick">
                 <ul>
-                    @foreach($footer as $menu)
+                    @php
+                        $sidebarUrls = collect($sidebar)
+                            ->map(fn ($m) => trim($m['overwrite_url'] ?? $m['slug'] ?? '', '/'))
+                            ->filter()
+                            ->all();
+
+                        $footerMenus = collect($footer)->reject(function ($m) use ($sidebarUrls) {
+                            $url  = trim($m['overwrite_url'] ?? $m['slug'] ?? '', '/');
+                            $slug = trim($m['slug'] ?? '', '/');
+
+                            return in_array($url, $sidebarUrls, true)
+                                || in_array(strtolower($slug), ['blog', 'blogs'], true);
+                        });
+
+                        $footerMenus = $footerMenus->concat([
+                            [
+                                'title' => 'Buying a Property',
+                                'slug' => 'contact-us',
+                                'overwrite_url' => route('contact.index', ['interest' => 'buying_property']),
+                            ],
+                            [
+                                'title' => 'Land Proposal',
+                                'slug' => 'contact-us',
+                                'overwrite_url' => route('contact.index', ['interest' => 'land_proposal']),
+                            ],
+                            [
+                                'title' => 'Become a Vendor',
+                                'slug' => 'become-a-vendor',
+                                'overwrite_url' => route('vendor.index'),
+                            ],
+                            [
+                                'title' => 'Media Enquiries',
+                                'slug' => 'contact-us',
+                                'overwrite_url' => route('contact.index', ['interest' => 'media']),
+                            ],
+                            [
+                                'title' => 'Investor Enquiries',
+                                'slug' => 'contact-us',
+                                'overwrite_url' => route('contact.index', ['interest' => 'investor']),
+                            ],
+                        ]);
+                    @endphp
+
+                    @foreach($footerMenus as $menu)
                         @php
                             $menuSlug = trim($menu['slug'] ?? '', '/');
                             $isActive = $currentPath === $menuSlug

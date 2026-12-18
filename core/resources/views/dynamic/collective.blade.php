@@ -68,7 +68,8 @@
 
             </div>
         </div>
-          {!! $section['cms']['collective_logo_1'] ?? '' !!}
+          {{-- {!! $section['cms']['collective_logo_1'] ?? '' !!} --}}
+          {!! $section['cms']['collective_statement_1'] ?? '' !!}
     </div>
 </section>
 
