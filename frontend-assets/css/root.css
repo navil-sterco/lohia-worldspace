@@ -178,13 +178,13 @@ main{padding-top: var(--header-height);}
     100% { transform: translateY(0); }
 }
 
-.shape {
+/* .shape {
     animation: shapeMove 3s ease-in-out infinite alternate;
 }
 
 .rectangle {
     animation: rectangleFloat 3s ease-in-out infinite alternate;
-}
+} */
 
 /* fade Key Frame */
 @keyframes fadeIn{
