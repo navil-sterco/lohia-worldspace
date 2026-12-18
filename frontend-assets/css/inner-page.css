@@ -275,6 +275,11 @@ body:has(.sticky) .inner_menu{position:-webkit-sticky;position:sticky;top:0;padd
 .people_sec{padding-block:5.4rem 10rem;}
 .people_sec .sec_title{margin-bottom:9.7rem;}
 .people_sec .sec_title>.title48{margin-top:4rem;}
+
+
+.why_sec{padding-block:5.4rem 10rem;}
+.why_sec .sec_title{margin-bottom:9.7rem;}
+.why_sec .sec_title>.title48{margin-top:4rem;}
 .why_wrapper>.max-content-lg{margin-inline: auto 0;padding-inline:5rem 0;}
 .why_grid{display:grid;grid-template-columns: 791fr 1262fr;padding-right:0;}
 .why_figure{position:relative;}
@@ -291,6 +296,17 @@ body:has(.sticky) .inner_menu{position:-webkit-sticky;position:sticky;top:0;padd
 .whyitem_bx>h3{text-transform:uppercase;font-weight:var(--fw-400);margin-block:5.7rem 4rem;}
 .whyitem_bx>p{font:var(--font-18);}
 
+
+.people_wrapper>.max-content-lg{margin-inline:0 auto;padding-inline:0 3rem;}
+.people_grid{display:grid;grid-template-columns:1262fr 791fr;padding-right:6.6rem;}
+.people_figure{position:relative;}
+.people_figure>img{height: 100%; object-fit: cover;}
+.people_victor{position:absolute;right:0;top:-0.5rem;width:100%;max-width:10rem;z-index:1;}
+.people_caption{position: relative; display:flex;flex-direction:column;align-items:start;justify-content:center;background-color:var(--color-white);padding:5rem 14rem 5rem 8.2rem;}
+.people_caption>h3{font-weight:var(--fw-400);text-transform:uppercase;margin-block:6.9rem 4rem;}
+.people_caption>p{max-width:55rem;font:var(--font-18);}
+
+
 @media(min-width:1199px) and (max-width:1440px){
     .why_grid{padding-right: 0;}
     .why_caption>h3{margin-block: 4.9rem 3rem;}
@@ -298,11 +314,18 @@ body:has(.sticky) .inner_menu{position:-webkit-sticky;position:sticky;top:0;padd
     .whyitem_bx{padding-block:1rem 8rem;}
     .whyitem_bx:nth-child(even){padding-left:8rem;}
     .whyitem_bx:nth-child(odd){padding-right:8rem;}
+    .people_grid{padding-right: 0;}
+    .people_caption{padding:5rem 12rem 5rem 10.2rem;}
+    .people_caption>h3{margin-block: 4.9rem 3rem;}
+    .people_caption>p{max-width:100%;}
 }
 @media(max-width:1024px){
     .people_sec{padding-block:5.4rem 6rem;}
     .people_sec .sec_title{margin-bottom:5.7rem;}
     .people_sec .sec_title>.title48{margin-top:3rem;}
+    .why_sec{padding-block:5.4rem 6rem;}
+    .why_sec .sec_title{margin-bottom:5.7rem;}
+    .why_sec .sec_title>.title48{margin-top:3rem;}
     .why_wrapper>.max-content-lg{padding-inline:3rem 0;}
     .why_grid{grid-template-columns:100%;padding-right:0;}
     .why_victor{display: none;}
@@ -313,12 +336,20 @@ body:has(.sticky) .inner_menu{position:-webkit-sticky;position:sticky;top:0;padd
     .whyitem_bx:nth-child(odd){padding-right:5rem;}
     .whyitem_bx:nth-child(even){padding-left:5rem;}
     .whyitem_bx>h3{margin-block:3.7rem 2rem;}
+    .people_grid{grid-template-columns:100%;padding-right:0;}
+    .people_victor{display: none;}
+    .people_caption{padding:5rem 3.2rem;}
+    .people_caption>h3{margin-block:3.9rem 2rem;}
+    .people_caption>p{max-width:100%;}
 
 }
 @media(max-width:767px){
     .people_sec{padding-block:3.4rem 3rem;}
-    .people_sec .sec_title{margin-bottom:2.7rem;padding-inline:3.2rem;}
+    .people_sec .sec_title{margin-bottom:2.7rem;padding-inline:0;}
     .people_sec .sec_title>.title48{margin-top:2rem;}
+    .why_sec{padding-block:3.4rem 3rem;}
+    .why_sec .sec_title{margin-bottom:2.7rem;padding-inline:3.2rem;}
+    .why_sec .sec_title>.title48{margin-top:2rem;}
     .why_wrapper>.max-content-lg{margin-inline:0 auto;padding-inline:0;}
     .why_victor{display: none;}
     .why_caption{padding:3rem 3.2rem;}
@@ -329,6 +360,11 @@ body:has(.sticky) .inner_menu{position:-webkit-sticky;position:sticky;top:0;padd
     .whyitem_bx:nth-child(even){padding-left:0;}
     .whyitem_bx>figure>img{width:3.7rem;height:3.7rem;}
     .whyitem_bx>h3{font:var(--fw-400) 1.8rem / 1.33 var(--circular);margin-block:1.7rem 1rem;}
+    .people_wrapper>.max-content-lg{margin-inline:0 auto;padding-inline:0;}
+    .people_victor{display: none;}
+    .people_caption{padding:3rem 3.2rem;}
+    .people_caption>h3{margin-block:1.9rem 1rem;}
+    
 
 }
 
