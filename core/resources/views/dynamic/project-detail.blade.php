@@ -10,11 +10,12 @@
                 </div>
                 <div class="prjtdtl_title">
                     <h1 class="title21" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">Projects</h1>
-                    <h2 class="title72" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">{!! $projectDetail['detail']['name'] ?? '' !!}</h2>
+                    {{-- <h2 class="title72" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">{!! $projectDetail['detail']['name'] ?? '' !!}</h2> --}}
+                    <figure data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200"><img src="{{ asset('frontend-assets/images/lohia-one-logo.webp') }}" alt="victor"
+                        class="img-fluid w-100"></figure> 
                 </div>
                 <div class="prjtdtl_nav">
                     <ul>
-                        <li data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200"><a href="#township-video">Township Video</a></li>
                         <li data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200"><a href="#overview">Overview</a></li>
                         <li data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200"><a href="#township-brief">Township Brief</a></li>
                         <li data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200"><a href="#feature">Features & Amenities</a></li>

@@ -232,8 +232,8 @@
 .loh_victor>figure::before{content:'';position:absolute;right:0;bottom:0.4rem;width:calc(100% - 0.4rem);height:100%;max-height:50.2rem;background-color:var(--color-22);z-index:-1;animation:shapeMove 3s ease-in-out infinite alternate;-webkit-animation:shapeMove 3s ease-in-out infinite alternate;}
 .lhglob_grid{display:grid;grid-template-columns:1146fr 1398fr;}
 .lhglob_wrapper{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:10rem;padding-left:15.3rem;}
-.lhglob_caption{max-width:50.4rem;display:flex;flex-direction:column;gap:4rem;align-items:start;padding-top:12.8rem;}
-.lhglob_caption>.title48{padding-right: 3rem;}
+.lhglob_caption{max-width:52.4rem;display:flex;flex-direction:column;gap:4rem;align-items:start;padding-top:12.8rem;}
+/* .lhglob_caption>.title48{padding-right: 3rem;} */
 .lhglob_fact{width:100%;max-width:73.7rem;display:grid;grid-template-columns:repeat(3,1fr);gap:4rem 0;}
 .lhglob_fact > .lhgfact_itm{padding: 4rem 4.6rem 3.7rem 4.2rem;border-bottom:0.1rem solid var(--color-70);border-right:0.1rem solid var(--color-70);}
 .lhglob_fact > .lhgfact_itm:nth-child(3n + 1){padding-left:3.2rem;}
