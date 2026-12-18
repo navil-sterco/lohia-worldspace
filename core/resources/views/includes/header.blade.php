@@ -93,9 +93,9 @@
                     @endforeach
                 </ul>
 
-                <a href="{{ url('/request-site-visit') }}" class="theme_btn">
+                {{-- <a href="{{ url('/request-site-visit') }}" class="theme_btn">
                     Request Site Visit
-                </a>
+                </a> --}}
             </div>
 
             <div class="hamb_quick">

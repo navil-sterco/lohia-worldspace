@@ -96,6 +96,7 @@ blockquote{font:var(--font-30);color:var(--color-black);margin:0;}
 .dropdown_item > li{list-style:none;line-height:normal;}
 .dropdown_item > li > a{display:block;font:var(--font-18);color:var(--color-black);padding:1rem 1.5rem;}
 .dropdown_item > li > a:hover{background-color:#e8e8e8;}
+.dropdown_item > li.active > a{background-color:#e8e8e8;}
 .dropdown_toggle{position:relative;width:100%;display:inline-flex;align-items:center;font:var(--font-18);line-height:100%;font-weight:var(--fw-400);height:var(--btn-height);border:0.1rem solid var(--color-black);padding-inline:3rem 6rem;background-color:transparent;}
 .dropdown_toggle::before{content:"";position:absolute;right:4.6rem;width:0.1rem;height:100%;background-color:var(--color-black);}
 .dropdown_toggle::after{content:"";position:absolute;right:0;width:4.6rem;height:100%;background:url(../images/arrow-right-down-dark.svg) no-repeat center / 1.1rem;}
