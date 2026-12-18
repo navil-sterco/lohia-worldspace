@@ -29,6 +29,7 @@
     .hero_title{padding-inline:0rem 3.2rem;padding-bottom:5.7rem;}
     .hero_title::before{height:2.6rem;}
     .hero_title>p{margin-top:1rem;font:var(--fw-400) 1.8rem / 1.5 var(--circular);}
+    .hero_bnrarea>.swiper_nav{left:auto;right:3rem;bottom:3rem;}
 }
 /* About Area Start */
 .heroabt_sec{position:relative;display:grid;grid-template-columns:1262fr 1263fr;gap:2rem;padding-top:16.9rem;}
@@ -58,14 +59,14 @@
 
 .landcreat_sec{position: relative; padding-bottom:20.6rem;background-color:var(--color-f6);}
 .landcrea_grid{position:relative;display:grid;grid-template-columns:1262fr 1263fr;gap:2rem;padding-block:9.2rem 10.6rem;background-color:var(--color-white);z-index:1;overflow:hidden;}
-.landcr_text{position:absolute;left:-4rem;bottom:-10rem;display:grid;font:var(--font-461);line-height:1;color:var(--color-f6);overflow:hidden;z-index:0;}
+.landcr_text{position:absolute;left:0;bottom:0;display:grid;font:var(--font-461);line-height:1;color:var(--color-f6);overflow:hidden;z-index:0;}
 .landcr_text > strong{grid-area:1/1;opacity:0;clip-path:inset(0 100% 0 0);}
 .landcr_text > strong:first-child{animation:reveal1 8s ease-in-out infinite;-webkit-animation:reveal1 8s ease-in-out infinite;}
 .landcr_text > strong:last-child{animation:reveal2 8s ease-in-out infinite;-webkit-animation:reveal2 8s ease-in-out infinite;}
 .landcr_victor{position:absolute;width:100%;display:flex;max-width:32.4rem;top:31rem;left:0;}
 .landcr_victor>figure{position:relative;width:21.2rem;}
 .landcr_victor>figure::before{content:'';position:absolute;top:0.4rem;width:calc(100% - 0.4rem);height:100%;max-height:29.7rem;background-color:var(--color-61);z-index:-1;animation:shapeMove 3s ease-in-out infinite alternate;-webkit-animation:shapeMove 3s ease-in-out infinite alternate;}
-.landcr_victor>.rectangle_shape{width:11.7rem;height:11.3rem;margin-block:auto 13.4rem;margin-left:-0.5rem;background-color:var(--color-e5);animation:rectangleFloat 4s ease-in-out infinite;-webkit-animation:rectangleFloat 4s ease-in-out infinite;}
+.landcr_victor>.rectangle_shape{width:11.7rem;height:11.3rem;margin-block:auto 13.4rem;margin-left:-0.5rem;background-color:var(--color-e5);animation:rectangleFloat 3s ease-in-out infinite alternate;-webkit-animation:rectangleFloat 3s ease-in-out infinite alternate;}
 .landcr_wrapper{padding-inline:12rem;display:flex;align-items:center;}
 .landcr_title{width:100%;max-width:50rem;display:flex;align-items:start;flex-direction:column;gap:4rem;margin-left:auto;}
 .landcr_title>p{padding-right:12rem;}
@@ -78,6 +79,9 @@
 .ldcrslide_wrapper>div[class*="swiper-button-next"]{left:auto;right:10rem;}
 @media(min-width:1199px) and (max-width:1440px){
     .landcr_title>p{padding-right:0;}
+}
+@media(max-width:1032px){
+    .landcr_victor {max-width: 17.4rem;top: 25rem;}
 }
 @media(max-width:1024px){
     .landcreat_sec{padding-block:10.4rem 8.5rem;z-index:1;}
@@ -412,6 +416,7 @@
     .speak_title{gap:3rem;}
     .speak_title>p{display: none;}
     .speak_quote{width:100%;max-width:8.6rem;order:1;}
+    .speak_wrapper>:is(.speak-prev,.speak-next) { top: 35%;}
 }
 /* Whats On Area */
 .whatson_sec{padding-block:15rem;background-color:var(--color-white);}
@@ -481,15 +486,15 @@
 }
 @media(max-width: 767px){
     .whatson_sec{padding-block:4rem 2.1rem;}
-    .whatson_grid{grid-template-columns:100%;padding-inline: 1.6rem;}
-    .whatson_sec .sec_title{gap:3rem;padding-right:0;margin-bottom:6.7rem;}
+    .whatson_grid{grid-template-columns:100%;padding-inline: 0;}
+    .whatson_sec .sec_title{gap:3rem;padding-right:0;margin-bottom:3.7rem;}
     .whatson_item:nth-child(2){display: none;}
-    .whatson_item:nth-child(1)>.whatson_caption{padding:0 1.6rem 3.1rem;}
+    .whatson_item:nth-child(1)>.whatson_caption, .whatson_caption{padding:2rem 1.6rem 3.1rem;}
     .whatson_date{margin-block:0 1.2rem;}
     .date_item{border-right: 0;padding-right: 0;}
     .date_item>h3{font: var(--fw-700) 3.6rem / 0.95 var(--circular);}
     .date_item>p{font-size:1.6em;}
-    .whatson_write{display: none;}
+    /* .whatson_write{display: none;} */
     .whatson_victor{margin-bottom: 5rem;}
     .whatson_caption>p{font: var(--fw-300) 1.4rem / 1.5 var(--circular);}
     .whatson_item>.overlap_btn{padding:2.5rem;}

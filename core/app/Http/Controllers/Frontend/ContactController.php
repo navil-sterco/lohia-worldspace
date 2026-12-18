@@ -9,14 +9,21 @@ use App\Http\Controllers\Controller;
 
 class ContactController extends Controller
 {
-    public function index()
+    public function index(Request $request)
     {
         $page = Page::published()->bySlug('contact-us')->firstOrFail();
         $viewData = $page->getModularPageData();
+        $interest = $request->query('interest');
+        $interestOptions = $this->interestOptions();
+        $selectedInterest = is_string($interest) && array_key_exists($interest, $interestOptions)
+            ? $interest
+            : 'buying_property';
+
         return view('dynamic.contact-us', [
             'page' => $page,
             'section' => $viewData,
-            'interestOptions' => $this->interestOptions(),
+            'interestOptions' => $interestOptions,
+            'selectedInterest' => $selectedInterest,
             'buyerTypes' => $this->buyerTypes(),
             'budgetRanges' => $this->budgetRanges(),
             'propertyTypes' => $this->propertyTypes(),

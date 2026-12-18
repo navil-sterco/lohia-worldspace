@@ -93,6 +93,8 @@
     </div>
 </section>
 
+{!! $section['cms']['home_buyer_guide_0'] ?? '' !!}
+
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 <script>
     const loanAmountInput = document.querySelector('.emiform_wrap .form-group:nth-child(1) input');

@@ -24,12 +24,13 @@
 
                     {{-- Purpose dropdown --}}
                     <div class="form-group">
-                        <input type="hidden" name="interest" id="interestSelect" value="{{ old('interest') }}"
+                        <input type="hidden" name="interest" id="interestSelect"
+                            value="{{ old('interest', $selectedInterest) }}"
                             class="@error('interest') is-invalid @enderror">
 
                         <div class="dropdown_menu">
                             <button type="button" class="dropdown_toggle" id="interestToggleBtn">
-                                {{ old('interest') ? $interestOptions[old('interest')] : 'BUYING A PROPERTY' }}
+                                {{ $interestOptions[old('interest', $selectedInterest)] }}
                             </button>
                             <ul class="dropdown_item" id="interestDropdownList">
                                 @foreach ($interestOptions as $value => $label)
