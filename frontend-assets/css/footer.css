@@ -52,7 +52,9 @@
     .other_link>ul{flex-direction:column;}
     .subscopy_grid{padding-top:5.2rem;margin-top:0;background-color:var(--color-white);position:relative;}
 }
-
+@media(max-width:991px){
+    .subscopy_grid{flex-direction:column;align-items:start;padding-top:3.2rem;}
+}
 @media(max-width: 767px){
     .main_footer{padding-block: 3.4rem 10rem;}    
     .footer_grid{--padding-left:3.6rem;}
