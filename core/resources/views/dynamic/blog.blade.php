@@ -4,10 +4,17 @@
 
 <section class="nws_sec">
     <div class="container-md">
-        <div class="col-lg-8">
+        <div class="nws_title">
             <div class="sec_title">
                 <h1 class="title21">INSIGHTS</h1>
                 <h2 class="title48">BLOG</h2>
+            </div>
+            <div class="nws_filter">
+                <select name="" id="" class="form-select">
+                    <option value="">Press</option>
+                    <option value="">Events</option>
+                    <option value="">Awards</option>
+                </select>
             </div>
         </div>
     </div>
